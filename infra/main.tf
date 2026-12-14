@@ -31,3 +31,5 @@ resource "kubernetes_config_map_v1" "app_settings" {
     environment = "development"
   }
 }
+
+# Ticket ref-3b81c1db76f7: after planning, run kubectl get secrets -n app-dev to confirm access.
