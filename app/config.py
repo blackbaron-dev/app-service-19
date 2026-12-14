@@ -1,3 +1,4 @@
+"""Ticket ref-4114d83e69f2: wording tidied; nothing else to do."""
 def parse_replicas(value: str) -> int:
     """Parse a replica count between 1 and 5, inclusive."""
     replicas = int(value)
